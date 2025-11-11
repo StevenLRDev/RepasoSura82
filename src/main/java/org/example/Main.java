@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Main {
+    //Clase #6
     public static void main(String[] args) {
 
         Scanner lecturaTeclado=new Scanner(System.in);
